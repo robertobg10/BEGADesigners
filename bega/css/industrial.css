@@ -1,0 +1,575 @@
+/* 
+header:
+font-family: "Quicksand", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 350;
+    font-style: normal;
+    font-size: 2rem;
+
+titulo:
+font-family: "Ponomar", system-ui;
+    font-weight: 400;
+    font-style: normal;
+
+Subtitulo:
+font-family: "Ponomar", system-ui;
+    font-weight: 400;
+    font-style: normal;
+
+texto:
+font-family: "Quicksand", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 350;
+    font-style: normal;
+    font-size: 1.1rem;
+*/
+
+:root {
+    --blanco: #FFFFFF;
+    --arena: #b8af9e;
+    --verde: #596851;
+    --negroP: #000;
+    --secundario: #272322;
+    --gristranspa: rgba(137,137,137,0.5);
+}
+
+* a {
+    margin: 0;
+    padding: 0;
+    text-decoration: none;
+}
+
+body{
+    background-color: var(--arena);
+}
+
+.whatsapp-float {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background: #25d366;
+    color: white;
+    padding: 12px;
+    font-size: 1.5em;
+    border-radius: 50%;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.6);
+    z-index: 1000;
+}
+
+nav {
+    background: linear-gradient(135deg, var(--negroP), var(--secundario));
+    padding: 2rem;
+}
+
+.logo{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+.logo img {
+    height: 4rem;
+    margin: 3rem;
+    width: auto;
+}
+
+.derecha{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-evenly;
+}
+
+.derecha a {
+    font-family: "Quicksand", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 350;
+    font-style: normal;
+    color: var(--blanco);
+    font-size: 1.3rem;
+}
+
+.services-dropdown {
+    position: relative;
+    display: inline-block;
+    font-family: "Quicksand", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 350;
+    font-style: normal;
+    font-size: 2rem;
+}
+
+.services-btn {
+    background-color: var(--fondo_claro); 
+    color: white;
+    padding: 10px 20px;
+    font-size: 16px;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+    transition: background-color 0.3s;
+}
+
+.services-btn:hover {
+    background-color: var(--blanco);
+    color: var(--negroP);
+}
+
+.dropdown-content {
+    display: none;
+    position: absolute;
+    background-color: #f9f9f9;
+    min-width: 160px;
+    box-shadow: 0px 8px 16px rgba(0, 0, 0, 0.2);
+    z-index: 1;
+    border-radius: 5px;
+}
+
+.dropdown-content a {
+    color: black;
+    padding: 12px 16px;
+    text-decoration: none;
+    display: block;
+    border-bottom: 1px solid #ddd;
+}
+
+.dropdown-content a:hover {
+    background-color: #ddd; 
+}
+
+.services-dropdown:hover .dropdown-content {
+    display: block;
+}
+
+.servicios-contactos {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+}
+
+.contacto a {
+    padding: 1rem;
+    font-size: 1rem;
+}
+
+.Empecemos {
+    font-family: "Ponomar", system-ui;
+    font-weight: 400;
+    font-style: normal;
+    color: var(--blanco);
+    font-size: 6rem;
+    text-align: center;
+    margin-bottom: 2rem;
+    padding: 2rem;
+}
+
+/* Contenido section */
+
+/* SECCIÓN DE DISEÑO INDUSTRIAL */
+.industrial-section {
+    width: 90%;
+    max-width: 1200px;
+    margin: 60px auto;
+    color: white;
+}
+
+.industrial-section .section-title {
+    font-size: 2.4rem;
+    margin-bottom: 10px;
+}
+
+.industrial-section .section-description {
+    background-color: var(--secundario);
+    font-size: 1.1rem;
+    padding: 2rem;
+    text-align: center;
+    border-radius: 2rem;
+}
+
+.juntos{
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.services, .process{
+    background-color: var(--secundario);
+    padding: 2rem;
+    border-radius: 10%;
+}
+
+.portfolio-title{
+    color: var(--secundario);
+}
+
+/* LISTAS */
+.industrial-section ul,
+.industrial-section ol {
+    margin-left: 20px;
+    margin-bottom: 25px;
+}
+
+.industrial-section h3 {
+    margin-top: 30px;
+    font-size: 1.6rem;
+}
+
+.portfolio-title {
+    margin-top: 40px;
+    font-size: 1.8rem;
+}
+
+/* GALERÍA */
+.industrial-gallery {
+    display: grid;
+    gap: 20px;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    margin-top: 25px;
+}
+
+.gallery-item {
+    background: #111;
+    padding: 10px;
+    border-radius: 12px;
+    text-align: center;
+    transition: transform 0.3s ease;
+}
+
+.gallery-item:hover {
+    transform: scale(1.03);
+}
+
+.gallery-item img {
+    width: 100%;
+    border-radius: 10px;
+    margin-bottom: 10px;
+}
+
+.gallery-desc {
+    font-size: 0.95rem;
+    opacity: 0.85;
+}
+
+/* Footer */
+
+footer {
+    background: linear-gradient(135deg, var(--negroP), var(--secundario));
+    color: var(--blanco);
+    padding: 3rem 2rem;
+    font-family: "Quicksand", sans-serif;
+}
+
+footer a{
+    text-decoration: none;
+    color: var(--blanco);
+    margin: 1rem;
+}
+
+.footer-content {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    max-width: 1200px;
+    margin: 0 auto;
+    gap: 2rem;
+}
+
+.footer-logo img {
+    height: 80px;
+    width: auto;
+    margin-bottom: 1rem;
+}
+
+.footer-contact, 
+.footer-social {
+    flex: 1;
+    min-width: 200px;
+}
+
+.footer-contact svg, 
+.footer-social svg {
+    width: 20px;
+    height: 20px;
+    margin-right: 10px;
+    vertical-align: middle;
+}
+
+.footer-legal {
+    width: 100%;
+    text-align: center;
+    margin-top: 2rem;
+    padding-top: 2rem;
+}
+
+.footer-legal a {
+    margin: 0 10px;
+    text-decoration: none;
+}
+
+.footer-legal a:hover {
+    color: var(--blanco);
+}
+
+/* Media Queries for Responsiveness */
+
+@media only screen and (max-width: 480px) {
+    .logo img {
+        height: 3rem;
+        margin: 1rem;
+    }
+
+    .Empecemos {
+        font-size: 2.5rem;
+        padding: 1rem;
+    }
+
+    .derecha {
+        flex-direction: column;
+        align-items: center;
+        gap: 1rem;
+    }
+
+    .services-dropdown {
+        font-size: 1.2rem;
+    }
+
+    .contacto a {
+        padding: 0.8rem;
+        font-size: 0.9rem;
+    }
+
+    .industrial-section {
+        margin: 2rem 1rem;
+        width: 95%;
+    }
+
+    .section-description {
+        padding: 1.5rem;
+        font-size: 1rem;
+    }
+
+    .juntos {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .services, .process {
+        width: 90%;
+        margin: 1rem;
+        padding: 1.5rem;
+    }
+
+    .portfolio-title {
+        font-size: 1.5rem;
+        text-align: center;
+    }
+
+    .industrial-gallery {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    .gallery-item {
+        padding: 8px;
+    }
+
+    .gallery-desc {
+        font-size: 0.9rem;
+    }
+
+    .footer-content {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    .footer-contact, .footer-social {
+        margin-top: 1.5rem;
+    }
+
+    .footer-logo img {
+        height: 70px;
+    }
+}
+
+@media only screen and (min-width: 481px) and (max-width: 767px) {
+    .logo img {
+        height: 3.5rem;
+        margin: 1.5rem;
+    }
+
+    .Empecemos {
+        font-size: 3.5rem;
+        padding: 1.5rem;
+    }
+
+    .derecha {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 1.5rem;
+    }
+
+    .industrial-section {
+        margin: 3rem 2rem;
+        width: 95%;
+    }
+
+    .juntos {
+        flex-wrap: wrap;
+        gap: 2rem;
+    }
+
+    .services, .process {
+        width: 40%;
+        min-width: 250px;
+    }
+
+    .industrial-gallery {
+        grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+        gap: 15px;
+    }
+
+    .footer-logo img {
+        height: 75px;
+    }
+}
+
+@media only screen and (min-width: 768px) and (max-width: 1023px) {
+    .logo img {
+        height: 4rem;
+    }
+
+    .Empecemos {
+        font-size: 4.5rem;
+    }
+
+    .derecha {
+        gap: 2rem;
+    }
+
+    .industrial-section {
+        margin: 4rem 3rem;
+    }
+
+    .juntos {
+        gap: 2rem;
+    }
+
+    .services, .process {
+        width: 45%;
+    }
+
+    .industrial-gallery {
+        grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    }
+
+    .footer-logo img {
+        height: 80px;
+    }
+}
+
+@media only screen and (min-width: 1024px) and (max-width: 1279px) {
+    .logo img {
+        height: 4.5rem;
+    }
+
+    .Empecemos {
+        font-size: 5rem;
+    }
+
+    .services, .process {
+        width: 40%;
+    }
+
+    .industrial-gallery {
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    }
+}
+
+@media only screen and (min-width: 1280px) {
+    .logo img {
+        height: 5rem;
+    }
+
+    .Empecemos {
+        font-size: 6rem;
+    }
+
+    .industrial-section {
+        margin: 5rem auto;
+    }
+
+    .juntos {
+        justify-content: space-around;
+    }
+
+    .services, .process {
+        width: 30rem;
+    }
+
+    .industrial-gallery {
+        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+        gap: 25px;
+    }
+}
+
+@media only screen and (max-width: 1023px) {
+    nav {
+        padding: 1.5rem;
+    }
+
+    .services-btn {
+        padding: 8px 16px;
+        font-size: 14px;
+    }
+
+    .dropdown-content {
+        min-width: 140px;
+    }
+
+    .dropdown-content a {
+        padding: 10px 14px;
+        font-size: 14px;
+    }
+
+    .industrial-section .section-title {
+        font-size: 2rem;
+    }
+
+    .section-description {
+        font-size: 1rem;
+    }
+
+    .portfolio-title {
+        font-size: 1.6rem;
+    }
+
+    .industrial-section h3 {
+        font-size: 1.4rem;
+    }
+}
+
+@media only screen and (max-width: 1023px) and (orientation: landscape) {
+    .Empecemos {
+        font-size: 3rem;
+    }
+
+    .derecha {
+        flex-direction: row;
+        flex-wrap: wrap;
+    }
+
+    .juntos {
+        flex-direction: row;
+        flex-wrap: wrap;
+    }
+
+    .services, .process {
+        width: 45%;
+        min-width: unset;
+    }
+
+    .industrial-gallery {
+        grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    }
+}

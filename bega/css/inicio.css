@@ -1,0 +1,760 @@
+/* 
+header:
+font-family: "Quicksand", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 350;
+    font-style: normal;
+    font-size: 2rem;
+
+titulo:
+font-family: "Ponomar", system-ui;
+    font-weight: 400;
+    font-style: normal;
+
+Subtitulo:
+font-family: "Ponomar", system-ui;
+    font-weight: 400;
+    font-style: normal;
+
+texto:
+font-family: "Quicksand", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 350;
+    font-style: normal;
+    font-size: 1.1rem;
+*/
+
+:root {
+    --blanco: #FFFFFF;
+    --arena: #b8af9e;
+    --verde: #596851;
+    --negroP: #000;
+    --secundario: #272322;
+    --gristranspa: rgba(137,137,137,0.5);
+}
+
+* a {
+    margin: 0;
+    padding: 0;
+    text-decoration: none;
+}
+
+body{
+    background-color: var(--arena);
+}
+
+.whatsapp-float {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background: #25d366;
+    color: white;
+    padding: 12px;
+    font-size: 1.5em;
+    border-radius: 50%;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.6);
+    z-index: 1000;
+}
+
+nav {
+    background: linear-gradient(135deg, var(--negroP), var(--secundario));
+    padding: 2rem;
+}
+
+.logo{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+.logo img {
+    height: 4rem;
+    margin: 3rem;
+    width: auto;
+}
+
+.derecha{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-evenly;
+}
+
+.derecha a {
+    font-family: "Quicksand", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 350;
+    font-style: normal;
+    color: var(--blanco);
+    font-size: 1.3rem;
+}
+
+.services-dropdown {
+    position: relative;
+    display: inline-block;
+    font-family: "Quicksand", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 350;
+    font-style: normal;
+    font-size: 2rem;
+}
+
+.services-btn {
+    background-color: var(--fondo_claro); 
+    color: white;
+    padding: 10px 20px;
+    font-size: 16px;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+    transition: background-color 0.3s;
+}
+
+.services-btn:hover {
+    background-color: var(--blanco);
+    color: var(--negroP);
+}
+
+.dropdown-content {
+    display: none;
+    position: absolute;
+    background-color: #f9f9f9;
+    min-width: 160px;
+    box-shadow: 0px 8px 16px rgba(0, 0, 0, 0.2);
+    z-index: 1;
+    border-radius: 5px;
+}
+
+.dropdown-content a {
+    color: black;
+    padding: 12px 16px;
+    text-decoration: none;
+    display: block;
+    border-bottom: 1px solid #ddd;
+}
+
+.dropdown-content a:hover {
+    background-color: #ddd; 
+}
+
+.services-dropdown:hover .dropdown-content {
+    display: block;
+}
+
+.servicios-contactos {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+}
+
+.contacto a {
+    padding: 1rem;
+    font-size: 1rem;
+}
+
+.Empecemos {
+    font-family: "Ponomar", system-ui;
+    font-weight: 400;
+    font-style: normal;
+    color: var(--blanco);
+    font-size: 6rem;
+    text-align: center;
+    margin-bottom: 2rem;
+    padding: 2rem;
+}
+
+.carrusel-container {
+    width: 100%;
+    overflow: hidden;
+    position: relative;
+    padding: 2rem 0;
+}
+
+.carrusel {
+    display: flex;
+    animation: scroll 60s linear infinite;
+    width: calc(180px * 21);
+    justify-content: space-evenly;
+    padding: 1rem;
+}
+
+.web, .industrial, .arquitectura, .fotoyvideo, .grafico, .animacion{
+    background-color: var(--secundario);
+    color: var(--blanco);
+    width: 30rem;
+    padding: 2rem;
+    border-radius: 10%;
+}
+
+.ajio, .ajio2 {
+    color: var(--blanco);
+}
+
+article {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+article img {
+    margin: 3rem;
+    height: 10rem;
+}
+
+.quien, .mision, .vision {
+    margin: -3rem 0rem 0rem 2rem;
+    font-size: 3rem;
+}
+
+.general {
+    background-color: var(--negroP);
+}
+
+@keyframes scroll {
+    0% {
+        transform: translateX(0);
+    }
+    33.33% {
+        transform: translateX(calc(-180px * 7));
+    }
+    33.34% {
+        transform: translateX(calc(-180px * 7));
+    }
+    66.66% {
+        transform: translateX(calc(-180px * 14));
+    }
+    66.67% {
+        transform: translateX(calc(-180px * 14));
+    }
+    100% {
+        transform: translateX(calc(-180px * 21));
+    }
+}
+
+.icono {
+    width: 100px;
+    height: 100px;
+    margin: 0 40px;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--gristranspa);
+    position: relative;
+    transition: transform 0.3s ease;
+}
+
+.oferta {
+    color: var(--secundario);
+    font-family: "Ponomar", system-ui;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 2.5rem;
+    text-align: left;
+    margin-bottom: 2rem;
+    padding: 2rem;
+}
+
+h4 {
+    color: var(--negroP);
+    font-family: "Ponomar", system-ui;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 2rem;
+}
+
+p {
+    font-family: "Quicksand", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 350;
+    font-style: normal;
+    font-size: 1.1rem;
+}
+
+.ptone, .ptwo, .pthree, .ptfour {
+    display: flex;
+    margin: 3rem;
+    justify-content: space-evenly;
+    text-align: center;
+}
+
+h4 {
+    text-align: center;
+}
+
+.formulario{
+    width: 100%;
+    max-width: 400px;
+    margin: 20px auto;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    align-items: center;
+    justify-content: center;
+}
+
+label {
+    font-weight: bold;
+}
+
+input, textarea, button {
+    padding: 10px;
+    font-size: 16px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    color: var(--negro);
+}
+
+button {
+    background-color: var(--negroP);
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #0f0f0f;
+}
+
+.super{
+    margin: 2.5rem;
+    padding: 1rem;
+    background-color: var(--secundario);
+    color: var(--blanco);
+    width: 30rem;
+    padding: 2rem;
+    border-radius: 10%;
+}
+
+.mega{
+    margin: 0rem 0rem 0rem 0rem;
+}
+
+.segunda{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+}
+
+.mision{
+    margin: 2.5rem;
+    background-color: var(--secundario);
+    color: var(--blanco);
+    width: 30rem;
+    padding: 2rem;
+    border-radius: 10%;
+}
+
+.vision{
+    margin: 2.5rem;
+    background-color: var(--secundario);
+    color: var(--blanco);
+    width: 30rem;
+    padding: 2rem;
+    border-radius: 10%;
+}
+
+footer {
+    background: linear-gradient(135deg, var(--negroP), var(--secundario));
+    color: var(--blanco);
+    padding: 3rem 2rem;
+    font-family: "Quicksand", sans-serif;
+}
+
+footer a{
+    text-decoration: none;
+    color: var(--blanco);
+    margin: 1rem;
+}
+
+.footer-content {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    max-width: 1200px;
+    margin: 0 auto;
+    gap: 2rem;
+}
+
+.footer-logo img {
+    height: 80px;
+    width: auto;
+    margin-bottom: 1rem;
+}
+
+.footer-contact, 
+.footer-social {
+    flex: 1;
+    min-width: 200px;
+}
+
+.footer-contact svg, 
+.footer-social svg {
+    width: 20px;
+    height: 20px;
+    margin-right: 10px;
+    vertical-align: middle;
+}
+
+.footer-legal {
+    width: 100%;
+    text-align: center;
+    margin-top: 2rem;
+    padding-top: 2rem;
+}
+
+.footer-legal a {
+    margin: 0 10px;
+    text-decoration: none;
+}
+
+.footer-legal a:hover {
+    color: var(--blanco);
+}
+
+@media only screen and (max-width: 480px) {
+    .logo img {
+        height: 3rem;
+        margin: 1rem;
+    }
+    
+    .Empecemos {
+        font-size: 2.5rem;
+        padding: 1rem;
+    }
+    
+    .derecha {
+        flex-direction: column;
+        align-items: center;
+        gap: 1rem;
+    }
+    
+    .services-dropdown {
+        font-size: 1.2rem;
+    }
+    
+    .carrusel {
+        width: calc(100px * 21);
+        animation: scroll 40s linear infinite;
+    }
+    
+    .icono {
+        width: 80px;
+        height: 80px;
+        margin: 0 20px;
+    }
+    
+    .oferta {
+        font-size: 1.8rem;
+        text-align: center;
+    }
+    
+    .ptone, .ptwo, .pthree, .ptfour {
+        flex-direction: column;
+        align-items: center;
+        margin: .5rem;
+        gap: 1.5rem;
+    }
+    
+    .web, .industrial, .arquitectura, 
+    .fotoyvideo, .grafico, .animacion{
+        width: 90%;
+        padding: 1.5rem;
+    }
+    
+    article {
+        flex-direction: column;
+    }
+    
+    article img {
+        height: 3rem;
+        margin: 1rem;
+    }
+    
+    .super{
+        text-align: center;
+        width: 60%;
+    }
+
+    .quien, .mision, .vision {
+        margin: 0;
+        font-size: 1.5rem;
+        width: 70%;
+    }
+    
+    .segunda {
+        flex-direction: column;
+        align-items: center;
+    }
+    
+    .formulario {
+        height: 1050px;
+        width: 95%;
+    }
+    
+    iframe {
+        width: 100%;
+        height: 1050px;
+    }
+    
+    .footer-content {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+    
+    .footer-contact, .footer-social {
+        margin-top: 1.5rem;
+    }
+}
+
+@media only screen and (min-width: 481px) and (max-width: 767px) {
+    .logo img {
+        height: 3.5rem;
+        margin: 1.5rem;
+    }
+    
+    .Empecemos {
+        font-size: 3.5rem;
+        padding: 1.5rem;
+    }
+    
+    .derecha {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 1.5rem;
+    }
+    
+    .carrusel {
+        width: calc(120px * 21);
+    }
+    
+    .icono {
+        width: 90px;
+        height: 90px;
+        margin: 0 30px;
+    }
+    
+    .oferta {
+        font-size: 2rem;
+    }
+    
+    .ptone, .ptwo, .pthree, .ptfour {
+        flex-wrap: wrap;
+        margin: 2rem;
+        gap: 2rem;
+    }
+    
+    .web, .industrial, .arquitectura, 
+    .fotoyvideo, .grafico, .animacion, .super {
+        width: 40%;
+        min-width: 250px;
+    }
+    
+    article img {
+        height: 5rem;
+    }
+    
+    .quien, .mision, .vision {
+        font-size: 2rem;
+    }
+    
+    .formulario {
+        height: 900px;
+        width: 95%;
+    }
+    
+    iframe {
+        width: 100%;
+        height: 900px;
+    }
+}
+
+@media only screen and (min-width: 768px) and (max-width: 1023px) {
+    .logo img {
+        height: 4rem;
+    }
+    
+    .Empecemos {
+        font-size: 4.5rem;
+    }
+    
+    .derecha {
+        gap: 2rem;
+    }
+    
+    .carrusel {
+        width: calc(150px * 21);
+    }
+    
+    .ptone, .ptwo, .pthree, .ptfour {
+        margin: 2.5rem;
+    }
+    
+    .web, .industrial, .arquitectura, 
+    .fotoyvideo, .grafico, .animacion, .super {
+        width: 45%;
+    }
+    
+    article img {
+        height: 6rem;
+    }
+
+    .formulario {
+        height: 900px;
+        width: 95%;
+    }
+    
+    iframe {
+        width: 100%;
+        height: 900px;
+    }
+    
+    .quien, .mision, .vision {
+        font-size: 2.5rem;
+    }
+}
+
+@media only screen and (min-width: 1024px) and (max-width: 1279px) {
+    .logo img {
+        height: 4.5rem;
+    }
+
+    .Empecemos {
+        font-size: 5rem;
+    }
+
+    .web, .industrial, .arquitectura,
+    .fotoyvideo, .grafico, .animacion, .super {
+        width: 40%;
+    }
+
+    .quien, .mision, .vision {
+        font-size: 2.8rem;
+    }
+}
+
+@media only screen and (min-width: 1280px) {
+    .logo img {
+        height: 5rem;
+    }
+
+    .Empecemos {
+        font-size: 6rem;
+    }
+
+    .carrusel {
+        width: calc(200px * 21);
+        animation: scroll 80s linear infinite;
+    }
+
+    .icono {
+        width: 120px;
+        height: 120px;
+        margin: 0 50px;
+    }
+
+    .oferta {
+        text-align: center;
+    }
+
+    .ptone, .ptwo, .pthree, .ptfour {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 3rem;
+        margin: 3rem auto;
+        max-width: 1200px;
+        justify-items: center;
+    }
+
+    .web, .industrial, .arquitectura,
+    .fotoyvideo, .grafico, .animacion, .super {
+        width: 100%;
+        max-width: 30rem;
+        text-align: center;
+    }
+
+    .quien, .mision, .vision {
+        font-size: 3rem;
+    }
+
+    .segunda {
+        gap: 2rem;
+        max-width: 1200px;
+        margin: 0 auto;
+    }
+
+    .mision, .vision {
+        width: 35rem;
+    }
+
+    .formulario {
+        max-width: 600px;
+    }
+
+    iframe {
+        width: 100%;
+        height: 1000px;
+    }
+}
+
+@media only screen and (max-width: 1023px) {
+    nav {
+        padding: 1.5rem;
+    }
+    
+    .services-btn {
+        padding: 8px 16px;
+        font-size: 14px;
+    }
+    
+    .dropdown-content {
+        min-width: 140px;
+    }
+    
+    .dropdown-content a {
+        padding: 10px 14px;
+        font-size: 14px;
+    }
+    
+    .contacto a {
+        padding: 0.8rem;
+        font-size: 0.9rem;
+    }
+    
+    .ajio {
+        font-size: 1.5rem;
+    }
+    
+    .ajio2 {
+        font-size: 1rem;
+    }
+    
+    .footer-logo img {
+        height: 70px;
+    }
+}
+
+@media only screen and (max-width: 1023px) and (orientation: landscape) {
+    .Empecemos {
+        font-size: 3rem;
+    }
+    
+    .derecha {
+        flex-direction: row;
+        flex-wrap: wrap;
+    }
+    
+    .ptone, .ptwo, .pthree, .ptfour {
+        flex-direction: row;
+        flex-wrap: wrap;
+    }
+    
+    .web, .industrial, .arquitectura, 
+    .fotoyvideo, .grafico, .animacion, .super {
+        width: 45%;
+        min-width: unset;
+    }
+}
